@@ -1,0 +1,34 @@
+site_name: uk-FVCOM
+site_url: http://fvcom.smast.umassd.edu/
+site_description: User contributed documentation of FVCOM
+site_author: Plymouth Marine Laboratory, Marine Scotland, National Oceanography Center, and more
+
+repo_url: https://github.com/uk-fvcom/uk-fvcom.wiki/
+
+pages:
+- Background:
+    - Introduction: Introduction.md
+    - Motivation: .md
+- User guide:
+    - Obtaining the source code: Obtaining-the-source-code.md
+    - Building and installing: Building-and-installing.md 
+    - Setting up a simulation: Setting-up-a-simulation.md
+    - Configurations:
+        - Grids: GOTM.md
+        - Forcing: GETM.md
+    - Examples: 
+- Developers guide:
+    - User contributions: Developing-a-new-biogeochemical-model.md
+    - Using FABM and ERSEM: Using-FABM-from-a-physical-model.md
+    - List of standard variables: List-of-standard-variables.md
+    - 
+- Workshops and meetings:
+- Support: Support.md
+- How to cite: How-to-cite.md
+- Acknowledgements: Acknowledgements.md
+
+markdown_extensions:
+    - toc:
+        permalink:
+    - admonition:
+

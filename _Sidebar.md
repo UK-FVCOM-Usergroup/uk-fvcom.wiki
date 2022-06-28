@@ -1,6 +1,6 @@
 Background
 
-1. [[start#Source|Source]](start)
+1. [Source]](start)
 2. [Design considerations](Design-considerations)
 
 User guide

@@ -1,11 +1,11 @@
 Background
 
-1. [Introduction](Introduction)
+1. [Source code](home:)
 2. [Design considerations](Design-considerations)
 
 User guide
 
-1. [Obtaining the source code](Obtaining-the-source-code)
+1. [Grid considerations](grid)
 2. [Building and installing](Building-and-installing)
 3. [Setting up a simulation](Setting-up-a-simulation)
 4. Specific hosts
@@ -26,12 +26,9 @@ Developer guide
 2. [Using FABM from a physical model](Using-FABM-from-a-physical-model)
 3. [List of standard variables](List-of-standard-variables)
 
-Updates
-
-   * [FABM API 1.0](FABM-1.0)
 
 [Tips and tricks](Tips-and-tricks)  
-[Support](Support)  
+[Semi-implicit considerations](semi_implicit)  
 [How to cite](How-to-cite)  
 [Licensing and copyright](Licensing-and-copyright)  
 [Acknowledgements](Acknowledgements)

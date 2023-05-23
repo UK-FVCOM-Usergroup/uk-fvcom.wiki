@@ -2,9 +2,9 @@
 
 The FVCOM main webpage, hosted by the University of Massachusetts – Dartmouth (UMASS-D) has a wealth of information about current and past projects and news of upcoming FVCOM courses, workshop and releases [[https://www.fvcom.org/|FVCOM website]]. The code is now hosted in GitHub an freely available for download [[https://github.com/FVCOM-GitHub| GitHub official repository]]. The [[https://github.com/UK-FVCOM-Usergroup|FABM-FVCOM]] repository hosts the official FVCOM branch with added support for running [[https://github.com/fabm-model/fabm|FABM]] enabled Ecosystem models.  
 
-  * [Compiling FVCOM](Source:compile_fvcom)
-  * [FVCOM manual](Source:fvcom_manual)
-  * [Read the code](Source:read_the_code)
+  * [Compiling FVCOM](Setting-up-a-simulation#FVCOM )
+  * [FVCOM manual](http://fvcom.smast.umassd.edu/wp-content/uploads/2013/11/MITSG_12-25.pdf)
+  * [Read the code](https://github.com/UK-FVCOM-Usergroup/uk-fvcom)
 
 #### Intel Fortran compatibility issues for older FVCOM versions
 

@@ -127,3 +127,6 @@ A sample MATLAB script showing how to read in SMS files and perform the optimisa
     write_SMS_2dm(fullfile(conf.outbase, [conf.casename, '_adjusted.2dm']), ...
         Mobj.tri, x3, y3, Mobj.read_obc_nodes)
 ```
+## Other resources for mesh generation
+
+There are other tools for generating unstructured grid meshes that work with FVCOM. At PML we have used Matlab software such as [Distmesh](https://github.com/bfroehle/pydistmesh), [ADMESH](https://github.com/coltonjconroy/ADMESH), [MESH2D](https://github.com/dengwirda/mesh2d), and [OceanMesh2D](https://github.com/CHLNDDEV/OceanMesh2D). Other approaches worth noting are [Shingle](http://github.com/shingleproject/Shingle) and [Triangle](https://github.com/drufat/triangle)

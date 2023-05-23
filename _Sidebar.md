@@ -5,7 +5,7 @@ Background
 
 User guide
 1. [Getting FVCOM](get_fvcom)
-2. [Building and installing](Building-and-installing)
+2. [Building and installing](Setting-up-a-simulation)
    * [[Compiling FVCOM]](Setting-up-a-simulation#FVCOM)
    * [[Compiling FVCOM with GTOM]](Setting-up-a-simulation#FVCOM-GOTM)
    * [[Compiling with FABM support]](Setting-up-a-simulation#FVCOM-FABM:-support-for-biogeochemical-models)

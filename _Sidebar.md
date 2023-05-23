@@ -1,13 +1,15 @@
 Background
 
 === FVCOM Wiki ===
-1. [Introduction](home:)
+1. [Introduction](Home)
 
 User guide
 1. [Getting FVCOM](get_fvcom)
-2. [Grid considerations](grid)
 2. [Building and installing](Building-and-installing)
-3. [Setting up a simulation](Setting-up-a-simulation)
+   * [[Setting up a simulation#FVCOM|Compiling FVCOM]](Setting-up-a-simulation)
+3. [Grid considerations](grid)
+   
+4. [Setting up a simulation](Setting-up-a-simulation)
     * [[start#grids|Grids]]
     * [[start#open_boundaries|Open Boundaries]]
     * [[start#surface_forcing|Surface Forcing]]

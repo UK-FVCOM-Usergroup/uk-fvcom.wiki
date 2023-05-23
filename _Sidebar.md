@@ -20,7 +20,7 @@ User guide
     * [Nesting and outputs](configure#nesting_and_outputs)
     * [FVCOM-ERSEM](configure#fvcom-ersem)
     * [Lagrangian Particles](configure#lagrangian_particles)
-    * [Tidal Turbines](configure#tidal_turbines)
+    * [Tidal Turbines](tidal_turbines)
 
 Developer guide
 
@@ -29,11 +29,12 @@ Developer guide
 3. [List of standard variables](List-of-standard-variables)
 
 
-[Tips and tricks](Tips-and-tricks)  
+[Tips and tricks](configure#Tips)  
 [Semi-implicit considerations](semi_implicit)  
-[How to cite](How-to-cite)  
+[How to cite](How-to-cite.md)  
 [Licensing and copyright](Licensing-and-copyright)  
 [Acknowledgements](Acknowledgements)
+[Policy](policy)
 
 [![Build and test](https://github.com/fabm-model/fabm/workflows/Build%20and%20test/badge.svg?branch=master)](https://github.com/fabm-model/fabm/actions)
 [![DOI](https://zenodo.org/badge/47821762.svg)](https://zenodo.org/badge/latestdoi/47821762)

@@ -30,7 +30,7 @@ Some aspects of the configuration of FVCOM are outlined below. This includes con
   * [Outputting a subdomain of the main model domain](subdomain)
 
 ## FVCOM-FABM (ERSEM)
-  * [Running FVCOM-FABM](FVCOM-ERSEM)
+  * [Running FVCOM-FABM](fvcom-ersem)
 
 ## Lagrangian particles
   * [Offline Lagrangian run](offline_lagrangian)

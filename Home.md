@@ -15,7 +15,7 @@ Many of the examples and procedures described in this wiki have been the contrib
 While the vast majority of the examples use Matlab code from the fvcom-toolbox, at PML we have been using PyFVCOM since 2019. We will update the wiki to reflect usage of the new resource as time permits. If you want to contribute feel free to contact us!
 
 ## Tools
-  * [VisIt](Tools#VisIt) - a free interactive parallel visualization and graphical analysis tool for viewing scientific data on Unix and PC platforms
+  * [VisIt](visit) - a free interactive parallel visualization and graphical analysis tool for viewing scientific data on Unix and PC platforms
   * [fvcom-toolbox](Tools#fvcom-toolbox) - a MATLAB toolbox for generating FVCOM input files and processing output files
   * [SMS](sms) - proprietary Windows software to generate unstructured grids for use in FVCOM
   * [PyFVCOM](pyfvcom) - an ever-growing toolbox of tools in Python to read FVCOM model outputs and perform FVCOM post-processing
@@ -42,5 +42,6 @@ Users share here their experiences and work flows to setup and run a domain. The
   * [Firth of Forth](Firth of Forth#Marine Scotland)
   * [[Idealised estuary#Plymouth Marine Laboratory|Idealised Estuary - FABM and Sediments]]
   * [[Lymebay#Plymouth Marine Laboratory|Lymebay - FABM-ERSEM-SPM]]
+  * [Conway domain](locate_domain)
 
 

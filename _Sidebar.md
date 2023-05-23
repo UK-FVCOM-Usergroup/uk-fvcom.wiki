@@ -9,7 +9,6 @@ User guide
    * [[Compiling FVCOM]](Setting-up-a-simulation#FVCOM)
    * [[Compiling FVCOM with GTOM]](Setting-up-a-simulation#FVCOM-GOTM)
    * [[Compiling with FABM support]](Setting-up-a-simulation#FVCOM-FABM:-support-for-biogeochemical-models)
-   * 
 3. [Grid considerations](grid)
    
 4. [Setting up a simulation](Setting-up-a-simulation)

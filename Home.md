@@ -17,29 +17,29 @@ While the vast majority of the examples use Matlab code from the fvcom-toolbox, 
 ## Tools
   * [VisIt](Tools#VisIt) - a free interactive parallel visualization and graphical analysis tool for viewing scientific data on Unix and PC platforms
   * [fvcom-toolbox](Tools#fvcom-toolbox) - a MATLAB toolbox for generating FVCOM input files and processing output files
-  * [SMS](Tools#SMS) - proprietary Windows software to generate unstructured grids for use in FVCOM
-  * [PyFVCOM](Tools#PyFVCOM) - an ever-growing toolbox of tools in Python to read FVCOM model outputs and perform FVCOM post-processing
-  * [PySeidon](Tools#PySeidon) - a Python post-processing library which performs a number of analyses (e.g. harmonic analysis) of FVCOM outputs.
-  * [MATLAB](Tools#post_processing) - An example MATLAB script for plotting FVCOM output
+  * [SMS](sms) - proprietary Windows software to generate unstructured grids for use in FVCOM
+  * [PyFVCOM](pyfvcom) - an ever-growing toolbox of tools in Python to read FVCOM model outputs and perform FVCOM post-processing
+  * [PySeidon](pyseidon) - a Python post-processing library which performs a number of analyses (e.g. harmonic analysis) of FVCOM outputs.
+  * [MATLAB](post_processing) - An example MATLAB script for plotting FVCOM output
 
 
-##
+
 ## Data Sets
 
 The pages below outline some useful data sets which have been used with FVCOM. This includes instructions on how to use the [FVCOM matlab toolbox](Tools#fvcom-toolbox) to obtain and process these data.
 
-  * [The NCEP Reanalysis 2 outputs](Data#NCEP_renalysis_II)
-  * [The Met Office's Unified Model and its outputs](Data#Met_Office_Unified_Model)
-  * [How to convert the Met Office's Unified Model outputs to netCDF](Data#conv_PP_files)
+  * [The NCEP Reanalysis 2 outputs](ncep_renalysis_ii)
+  * [The Met Office's Unified Model and its outputs](met_office_unified_model)
+  * [How to convert the Met Office's Unified Model outputs to netCDF](conv_pp_files)
 
 ## FVCOM Workshops
 Archived presentations and notes from previous workshops.
-  * [[Overview#workshops|Overview]]
+  * [Overview](workshops)
 
 ## Users contributions corner
 Users share here their experiences and work flows to setup and run a domain. These range from idealised setups accessible through the gitlab repository to real life implementations
 
-  * [[Firth of Forth#Marine Scotland|Firth of Forth]]
+  * [Firth of Forth](Firth of Forth#Marine Scotland)
   * [[Idealised estuary#Plymouth Marine Laboratory|Idealised Estuary - FABM and Sediments]]
   * [[Lymebay#Plymouth Marine Laboratory|Lymebay - FABM-ERSEM-SPM]]
 

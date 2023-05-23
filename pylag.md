@@ -13,5 +13,5 @@ A Python Lagrangian particle tracking framework written against FVCOM outputs, w
 
 ## Download
 
-The code is available from [[https://gitlab.em.pml.ac.uk/PyLag/PyLag.git|PML's GitLab]].
+The code is available from [PML's GitHub](https://github.com/pmlmodelling/pylag).
 

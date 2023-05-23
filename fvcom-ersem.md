@@ -2,7 +2,7 @@
 
 ### Introduction
 
-FVCOM can be used with a wide variety of biogeochemical models, including [[http://www.ersem.com|ERSEM]], through its coupling with the [[http://fabm.net|Framework for Aquatic Biogeochemical Models (FABM)]]. This FVCOM-FABM coupler is developed by PML. Interested users can register for access to the code via [[http://www.pml.ac.uk/Modelling/Access_Code|PML's modelling website]].
+FVCOM can be used with a wide variety of biogeochemical models, including [ERSEM](http://www.ersem.com), through its coupling with the [[http://fabm.net|Framework for Aquatic Biogeochemical Models (FABM)]]. This FVCOM-FABM coupler is developed by PML. Interested users can register for access to the code via [[http://www.pml.ac.uk/Modelling/Access_Code|PML's modelling website]].
 
 The main aspects of FABM configuration are detailed in the [[http://fabm.net/wiki|FABM wiki]]. FVCOM-specific options are detailed below.
 

@@ -18,7 +18,7 @@ User guide
     * [Rivers](configure#rivers)
     * [Groundwater](configure#groundwater)
     * [Nesting and outputs](configure#nesting_and_outputs)
-    * [FVCOM-ERSEM](configure#fvcom-ersem)
+    * [FVCOM-ERSEM](fvcom-ersem)
     * [Lagrangian Particles](configure#lagrangian_particles)
     * [Tidal Turbines](tidal_turbines)
 

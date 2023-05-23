@@ -6,7 +6,8 @@ Background
 User guide
 1. [Getting FVCOM](get_fvcom)
 2. [Building and installing](Building-and-installing)
-   * [[Setting up a simulation#FVCOM|Compiling FVCOM]](Setting-up-a-simulation)
+   * [[Compiling FVCOM]](Setting-up-a-simulation#FVCOM)
+   * [[Compiling FVCOM with GTOM]](Setting-up-a-simulation#FVCOM-GOTM)
 3. [Grid considerations](grid)
    
 4. [Setting up a simulation](Setting-up-a-simulation)

@@ -179,7 +179,9 @@ Set the following option in your `.nml` file:
 
 And finally, include your GOTM inputs in a file `casename_gotmturb.inp`, in the same directory as your other FVCOM inputs.
 
-# FVCOM-FABM: support for biogeochemical models
+# FVCOM-FABM
+
+FVCOM-FABM enables access to a range of biogeochemical models that are currently included within the FABM repository.
 
 To build FVCOM-FABM, you first compile FABM and then link FVCOM to it. To download the FVCOM-FABM code, please [[http://fvcom.smast.umassd.edu/wp-login.php?action=register|register first with UMASSD]] and then [[http://www.pml.ac.uk/Modelling_at_PML/Access_Code|with PML]] for access to the FVCOM-FABM code. Once registered, download the `FABM-ERSEM` branch from the [[https://gitlab.ecosystem-modelling.pml.ac.uk/fvcom/uk-fvcom/tree/FABM-ERSEM|PML GitLab repository]].
 
@@ -211,7 +213,7 @@ In the above, the value of `-DCMAKE_Fortran_FLAGS_DEBUG` is specific to the Inte
 
 By default, FABM is built with double precision. This is appropriate if you are using the flag `-DDOUBLE_PRECISION` when you compile FVCOM. If you intend to use single precision instead, you need to add `-DFABM_REAL_KIND='SELECTED_REAL_KIND(6)'` in the call to `cmake`.
 
-## FVCOM-FABM
+## FVCOM with FABM support
 
 To compile FVCOM with FABM support, edit the make.inc `FLAG_25` as follows and compile FVCOM as normal. If you have installed FABM to a custom location, adjust the `BIOLIB` and `BIOINCS` paths as necessary.
 

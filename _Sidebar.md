@@ -1,11 +1,11 @@
 Background
 
 === FVCOM Wiki ===
-1. [Source code](home:)
+1. [Introduction](home:)
 
 User guide
-
-1. [Grid considerations](grid)
+1. [Getting FVCOM](get_fvcom)
+2. [Grid considerations](grid)
 2. [Building and installing](Building-and-installing)
 3. [Setting up a simulation](Setting-up-a-simulation)
     * [[start#grids|Grids]]

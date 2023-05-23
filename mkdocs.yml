@@ -7,7 +7,7 @@ repo_url: https://github.com/uk-fvcom/uk-fvcom.wiki/
 
 pages:
 - Background:
-    - Introduction: Introduction.md
+    - Introduction: Home.md
     - Motivation: .md
 - User guide:
     - Obtaining the source code: Obtaining-the-source-code.md

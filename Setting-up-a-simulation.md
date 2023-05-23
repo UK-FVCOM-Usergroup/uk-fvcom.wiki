@@ -183,14 +183,14 @@ And finally, include your GOTM inputs in a file `casename_gotmturb.inp`, in the 
 
 FVCOM-FABM enables access to a range of biogeochemical models that are currently included within the FABM repository.
 
-To build FVCOM-FABM, you first compile FABM and then link FVCOM to it. To download the FVCOM-FABM code, please [[http://fvcom.smast.umassd.edu/wp-login.php?action=register|register first with UMASSD]] and then [[http://www.pml.ac.uk/Modelling_at_PML/Access_Code|with PML]] for access to the FVCOM-FABM code. Once registered, download the `FABM-ERSEM` branch from the [[https://gitlab.ecosystem-modelling.pml.ac.uk/fvcom/uk-fvcom/tree/FABM-ERSEM|PML GitLab repository]].
+To build FVCOM-FABM, you first compile FABM and then link FVCOM to it. To download the FVCOM-FABM code, download the `FABM-ERSEM` branch from the [UK-FVCOM group GitHub repository](https://github.com/UK-FVCOM-Usergroup/uk-fvcom/tree/FVCOM-FABM).
 
 ## FABM
 
 1. Download FABM from https://github.com/fabm-model/fabm.
 2. Extract the FABM source code (the example code below extracts the code to `$HOME/Code/fabm/src`)
-3. If you want to use FVCOM-FABM with [[http://www.ersem.com|ERSEM]], [[http://www.pml.ac.uk/Modelling_at_PML/Access_Code|register]] for access to the ERSEM source code, download the stable code from [[https://gitlab.ecosystem-modelling.pml.ac.uk/stable/ERSEM|PML GitLab]], and extract the source code (the example code below extracts the code to `$HOME/Code/ersem`)
-4. Make sure you have [[https://cmake.org|CMake]] 2.8.8 or higher installed.
+3. If you want to use FVCOM-FABM with [ERSEM](https://github.com/pmlmodelling/ersem), download the stable code and extract the source code (the example code below extracts the code to `$HOME/Code/ersem`)
+4. Make sure you have [CMake](https://cmake.org) 2.8.8 or higher installed.
 5. Compile FABM:
 
 ```bash

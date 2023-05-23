@@ -1,4 +1,6 @@
-FABM consists of two parts:
+FVCOM original code is released under MIT license and so is the present version in this repository, including the additional files corresponding to the FABM coupler.
+
+FABM itself consists of two parts:
 * the framework itself (everything except the [`src/models`](../tree/master/src/models) directory)
 * a collection of third-party biogeochemical models (the [`src/models`](../tree/master/src/models) directory).
 

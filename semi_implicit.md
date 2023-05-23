@@ -1,4 +1,5 @@
 **Some notes on semi-implicit usage**
+Contributed by Karsten Lettmann from Universitaet Oldenburg
 
 The semi-implicit time-stepping method has been implemented by Zhigang Lai as part of his PhD project (see e.g. Lai et al., 2010 ) and follows the theory e.g. described in Casulli and Cattani (1994). Many details of the method are provided in the FVCOM manual or these papers and the references therein. Here, we concentrate on the practical application and parameter settings.
 
@@ -56,9 +57,7 @@ Some experiences and suggestions:
 Literature:
 
 Casulli, V. and E. Cattani. 1994. Stability, accuracy and efficiency of a semi-implicit method for
-
 three-dimensional shallow water flow. Computers and Mathematics with Application, 27:
-
 99-112.
 
-Lai, Z., C. Chen, G. W. Cowles, and R. C. Beardsley (2010), A nonhydrostatic version of FVCOM: 1. Validation experiments, J. Geophys. Res., 115, C11010, doi:10.1029/2009JC005525.
+Lai, Z., C. Chen, G. W. Cowles, and R. C. Beardsley (2010), A nonhydrostatic version of FVCOM: 1.Validation experiments, J. Geophys. Res., 115, C11010, doi:10.1029/2009JC005525.

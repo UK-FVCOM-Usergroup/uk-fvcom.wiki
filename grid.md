@@ -36,7 +36,7 @@ To create the ASCII files necessary for FVCOM using the fvcom-toolbox, the proce
 
 Page 77, Figure 6.2 in the FVCOM manual suggests that elements along an open boundary should be as close to right-angled triangles as possible. As such, fvcom-toolbox includes a routine called `fix_inside_boundary` which will read a given SMS unstructured grid and adjust the positions of the nodes adjacent to the open boundaries specified to ensure they are as close to right-angled as possible. The resulting grid has no additional quality checks performed, so it is often necessary to load the grid into SMS to ensure the elements all fulfil the quality criteria defined in the FVCOM manual. In order to facilitate this, a new fuction `write_SMS_2dm` has been created to export an unstructured grid to SMS format. The figure below shows the results for the optimisation of an SMS unstructured grid (in red) and the resulting adjusted grid (in blue).
 
-{{:configuration:adjusted_triangulation.png?600|}}
+[[/images/adjusted_triangulation.png]]
 
 
 The `fix_inside_boundary.m` script is a bit brute force and has difficulties with the first and last nodes on an open boundary. This will possibly create overlapping elements at corners and between land and the open boundary. To mitigate this, make your open boundary more curved or edit `fix_inside_boundary.m` to check the angle between the two adjacent element edges to the current node for some minimum (i.e. if the angle is less than 90 degrees, skip this node).

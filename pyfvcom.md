@@ -20,4 +20,4 @@ The [repository](https://github.com/pmlmodelling/pyfvcom/tree/dev/examples) cont
 
 An example plot below shows tidal ellipses derived from FVCOM compared against equivalent ones from POLPRED.
 
-[[irish_sea_v10_fvcomv3.1.6_rito_polpred_fvcom_cartesian_3.1.6_rito_irish_sea_v10_m2_ellipses_cornwall.png| Tidal ellipses]] 
+[[/images/irish_sea_v10_fvcomv3.1.6_rito_polpred_fvcom_cartesian_3.1.6_rito_irish_sea_v10_m2_ellipses_cornwall.png| Tidal ellipses]] 

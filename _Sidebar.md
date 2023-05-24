@@ -20,7 +20,7 @@ User guide
     * [Nesting and outputs](configure#nesting_and_outputs)
     * [FVCOM-ERSEM](fvcom-ersem)
     * [Lagrangian Particles](configure#lagrangian_particles)
-    * [Tidal Turbines](tidal_turbines)
+    * [Tidal Turbines](tidal_turbine)
 
 Developer guide
 

@@ -201,13 +201,13 @@ In theory it should be possible to run both offline sediment and ERSEM as variab
 
 The figure series below shows a range of ERSEM output variables in June 2006 for the UK west coast.
 
-[/images/n3_n_surface_0501.png]
-[/images/p1_chl_surface_0501.png]
-[/images/o2_fair_surface_0501.png]
-[/images/o3_c_surface_0501.png]
-[/images/o3_ph_surface_0501.png]
-[/images/o3_ta_surface_0501.png]
-[/images/r1_c_surface_0501.png]
-[/images/r6_c_surface_0501.png]
-[/images/salinity_surface_0501.png]
-[/images/temp_surface_0501.png]
+[[/images/n3_n_surface_0501.png]]
+[[/images/p1_chl_surface_0501.png]]
+[[/images/o2_fair_surface_0501.png]]
+[[/images/o3_c_surface_0501.png]]
+[[/images/o3_ph_surface_0501.png]]
+[[/images/o3_ta_surface_0501.png]]
+[[/images/r1_c_surface_0501.png]]
+[[/images/r6_c_surface_0501.png]]
+[[/images/salinity_surface_0501.png]]
+[[/images/temp_surface_0501.png]]

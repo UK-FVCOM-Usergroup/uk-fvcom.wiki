@@ -1,5 +1,5 @@
 # Tidal Turbine Configuration
-
+Contributed by Roy O'Hara Murray from Marine Scotland
 ## Introduction
 The tidal turbine ‘module’ for FVCOM is a simple momentum sink following the approach of Yang et al. (2013) and is described in O'Hara Murray and Gallego (2016). Only the momentum sink contribution due to the thrust exhibited on the flow by the turbine is included. Yang et al. also included additional drag terms (due to support structures and blades) which could easily be added to the code.
 

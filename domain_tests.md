@@ -31,7 +31,7 @@ The bathymetry was initially interpolated (if file too large it would need to be
 
 The coastline and bathymetry were then used to create the mesh in ADMESH. 
 
-Input files can be generated using fvcom-toolbox [[:start|FVCOM]]
+Input files can be generated using [fvcom-toolbox](Tools) or [PyFVCOM](pyfvcom)
 
 ===  Generating input files ===
 

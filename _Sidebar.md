@@ -22,15 +22,15 @@ User guide
     * [Lagrangian Particles](configure#lagrangian_particles)
     * [Tidal Turbines](tidal_turbine)
 
-Developer guide
+5. Additional information of less frequent usage in no particular order
 
-1. [Developing a new biogeochemical model](Developing-a-new-biogeochemical-model)
-2. [Using FABM from a physical model](Using-FABM-from-a-physical-model)
-3. [List of standard variables](List-of-standard-variables)
-
-
-[Tips and tricks](configure#Tips)  
-[Semi-implicit considerations](semi_implicit)  
+   1. [Output of subdomains](subdomains)
+   2. [Use of Probes](probes)
+   3. [Read the code](read_the_code)
+   4. [Tips and tricks](configure#Tips)  
+   5. [Semi-implicit considerations](semi_implicit)  
+ 
+   
 [How to cite](How-to-cite.md)  
 [Licensing and copyright](Licensing-and-copyright)  
 [Acknowledgements](Acknowledgements)

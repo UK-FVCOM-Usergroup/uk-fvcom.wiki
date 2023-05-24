@@ -18,19 +18,20 @@ User guide
     * [Rivers](configure#rivers)
     * [Groundwater](configure#groundwater)
     * [Nesting and outputs](configure#nesting_and_outputs)
+    * [Sediment Transport Model](sediment_transport)
     * [FVCOM-ERSEM](fvcom-ersem)
     * [Lagrangian Particles](configure#lagrangian_particles)
     * [Tidal Turbines](tidal_turbine)
 
 5. Additional information of less frequent usage in no particular order
 
-   1. [Output of subdomains](subdomains)
+   1. [Output of subdomains](subdomain)
    2. [Use of Probes](probes)
    3. [Read the code](read_the_code)
    4. [Tips and tricks](configure#Tips)  
    5. [Semi-implicit considerations](semi_implicit)  
- 
-   
+
+
 [How to cite](How-to-cite.md)  
 [Licensing and copyright](Licensing-and-copyright)  
 [Acknowledgements](Acknowledgements)

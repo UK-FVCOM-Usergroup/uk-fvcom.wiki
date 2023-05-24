@@ -100,11 +100,11 @@ A FABM configuration is stored as a YAML file; a number of example configuration
 Biogeochemical variables can be initialised with a constant value or with spatially varying fields read from the restart file. The initialisation behaviour is configured through the `STARTUP_FABM_TYPE` variable in namelist `NML_FABM`:
 
 * To initialize each FABM variable across the entire domain with its default value in `fabm.yaml`, set `STARTUP_FABM_TYPE` to `'constant'`.
-* To initialize with spatially explicit values from a restart file (its path set through variable `STARTUP_FILE` in namelist `NML_STARTUP`), set `STARTUP_FABM_TYPE` to `'set values'`. A [[make_restart.m|sample MATLAB script]] uses the [[https://gitlab.ecosystem-modelling.pml.ac.uk/fvcom/fvcom-toolbox|FVCOM MATLAB toolbox]] to read in outputs from a larger regularly gridded model and interpolate them to the FVCOM grid before writing out the new values to a new restart file.
+* To initialize with spatially explicit values from a restart file (its path set through variable `STARTUP_FILE` in namelist `NML_STARTUP`), set `STARTUP_FABM_TYPE` to `'set values'`. A [sample MATLAB script](make_restart.m)] uses the [FVCOM MATLAB toolbox](https://github.com/pwcazenave/fvcom-toolbox) to read in outputs from a larger regularly gridded model and interpolate them to the FVCOM grid before writing out the new values to a new restart file.
 
 #### Rivers
 
-To prescribe the values of pelagic biogeochemical variables in river discharges, no FABM-specific options need to be set. FVCOM will simply look for each FABM variable in its river file(s). If present, the prescribed time series will be used. If not present, //the value of that variable is assumed to be zero// in the river discharge. An example of a river forcing file including ERSEM nutrients is detailed in this [[ncdump_rivers|NetCDF structure]]. The MATLAB function `write_FVCOM_river_ERSEM` exists to create river forcing files in the [[https://gitlab.em.pml.ac.uk/fvcom/fvcom-toolbox|FVCOM MATLAB toolbox]].
+To prescribe the values of pelagic biogeochemical variables in river discharges, no FABM-specific options need to be set. FVCOM will simply look for each FABM variable in its river file(s). If present, the prescribed time series will be used. If not present, //the value of that variable is assumed to be zero// in the river discharge. An example of a river forcing file including ERSEM nutrients is detailed in this [[ncdump_rivers|NetCDF structure]]. The MATLAB function `write_FVCOM_river_ERSEM` exists to create river forcing files in the [FVCOM MATLAB toolbox](https://github.com/pwcazenave/fvcom-toolbox).
 
 #### Open boundaries
 
@@ -201,13 +201,13 @@ In theory it should be possible to run both offline sediment and ERSEM as variab
 
 The figure series below shows a range of ERSEM output variables in June 2006 for the UK west coast.
 
-{{:configuration:n3_n_surface_0501.png?direct&400|}}
-{{:configuration:p1_chl_surface_0501.png?direct&400|}}
-{{:configuration:o2_fair_surface_0501.png?direct&400|}}
-{{:configuration:o3_c_surface_0501.png?direct&400|}}
-{{:configuration:o3_ph_surface_0501.png?direct&400|}}
-{{:configuration:o3_ta_surface_0501.png?direct&400|}}
-{{:configuration:r1_c_surface_0501.png?direct&400|}}
-{{:configuration:r6_c_surface_0501.png?direct&400|}}
-{{:configuration:salinity_surface_0501.png?direct&400|}}
-{{:configuration:temp_surface_0501.png?direct&400|}}
+[/images/n3_n_surface_0501.png]
+[/images/p1_chl_surface_0501.png]
+[/images/o2_fair_surface_0501.png]
+[/images/o3_c_surface_0501.png]
+[/images/o3_ph_surface_0501.png]
+[/images/o3_ta_surface_0501.png]
+[/images/r1_c_surface_0501.png]
+[/images/r6_c_surface_0501.png]
+[/images/salinity_surface_0501.png]
+[/images/temp_surface_0501.png]

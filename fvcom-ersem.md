@@ -168,7 +168,9 @@ Here, variable names such as `<VARIABLE1>` can be the name of a variable as it w
 FVCOM-FABM supports both reading and writing of nesting data for biogeochemical variables:
 
 * When FVCOM is configured to write out boundary data for a nested domain (`NCNEST_ON = T` in `NML_NCNEST`), the written files will include all of FABM's pelagic state variables.
-* If you want to use FVCOM's nesting functionality to provide the values of biogeochemical variables at the boundaries (e.g., values derived from a larger FVCOM setup that was configured to write out nesting data), you need to add `FABM_NESTING_ON = T` in namelist `NML_NESTING`. This will cause FVCOM to look for data for each pelagic biogeochemical variable in the nesting file (as set by `NESTING_FILE_NAME` in `NML_NESTING`).
+* If you want to use FVCOM's nesting functionality to provide the values of biogeochemical variables at the boundaries (e.g., values derived from a larger FVCOM setup that was configured to write out nesting data), you need to add `FABM_NESTING_ON = T` in namelist `NML_NESTING`. This will cause FVCOM to look for data for pelagic biogeochemical variable in the nesting file (as set by `NESTING_FILE_NAME` in `NML_NESTING`).
+* FVCOM can run with a subset of the biogeochemical model state variables. It will use whatever variables are included in the file and ignore the missing ones. In that case, make sure that you have some open boundary treatment also enabled. 
+* If you have FABM_MODEL = F in additional model namelist but have FABM_NESTING_ON = T the model will crash possibly without a useful error. 
 
 #### ERSEM and CSTM Sediment transport 
 

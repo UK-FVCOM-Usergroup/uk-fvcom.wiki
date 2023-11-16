@@ -1,0 +1,3 @@
+To register to the FVCOM users visit [UK-FVCOM jiscmail](https://www.jiscmail.ac.uk/cgi-bin/webadmin?A0=UK-FVCOM)
+
+-- To send mail to the uk-fvcom mailing list, address it to [uk-fvcom@jiscmail.ac.uk](mailto:uk-fvcom@jiscmail.ac.uk). To unsubscribe, go to [https://www.jiscmail.ac.uk](https://Fwww.jiscmail.ac.uk). For any other help, email [uk-fvcom-request@jiscmail.ac.uk](mailto:uk-fvcom-request@jiscmail.ac.uk).

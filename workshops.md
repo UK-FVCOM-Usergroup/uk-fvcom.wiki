@@ -100,3 +100,10 @@ This section outlines the discussions which took place at each UK FVCOM Workshop
 
 
 Minutes of the discussion sessions: {{ :overview:fvcom_2019_discussion.pdf |}}
+
+## 11th Workshop - Plymouth 2024
+
+
+* Two half days.
+* CEFAS, University of Aberdeen,  MSS, PML, NOCL,MOWI, INCOIS, University of Oldenburg (Germany), Akvaplan-niva (Norway), SEPA
+* Themes included interaction between man-made structures and the environment, aquaculture, mCDR, water quality or new pollutants.
